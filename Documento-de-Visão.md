@@ -54,7 +54,7 @@ O meu projeto visa solucionar os problemas que ele enfrenta na hamburgueria.
 | Necessidade | Prioridade | Interesses | Solução atual | Solução proposta |
 | --- | --- | --- | --- | --- |
 | Gerenciar os pedidos | Alta | Gerenciar os pedidos que são anotados para não serem esquecidos | Método manual e ineficiente | Exercer uma gerência mais eficiente nas anotações dos pedidos da atendente com o auxílio de um software com maior confiabilidade que o sistema anterior. |
-| Controle de produtos e gastos | Alta | Gerenciar os gastos de compras de produtos e dos salários dos funcionários de forma mensal | O dono anota tudo em um caderno, mas não tem uma precisão nos gastos de tudo | O dono poderá gerenciar os gostos das compras dos produtos e dos salário dos funcionários e terá um histórico contendo tudo o que foi realizado |
+| Controle de produtos e gastos | Alta | Gerenciar os gastos de compras de produtos e dos salários dos funcionários de forma mensal | O dono anota tudo em um caderno, mas não tem uma precisão exata nos gastos de tudo e na quantidade de produtos em estoque| O dono poderá gerenciar os gostos das compras dos produtos e dos salário dos funcionários e terá um histórico contendo tudo o que foi realizado |
 # 4 Visão geral do produto
 ## 4.1 Perspectiva do produto
 O sistema ira oferecer uma maneira de saber e controlar os gastos realizados de forma mensal das compras dos produtos e a quant e dos salários dos funcionários, tendo também um histórico dos gastos feitos, gerenciar os pedidos que são anotados de modo que não sejam esquecidos de serem anotados.
