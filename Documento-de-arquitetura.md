@@ -16,17 +16,16 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.2 Descrição dos Casos de Uso
 | Casos de uso | Descrição |
 | --- | --- |
-| UC01 - Favorita Pedidos | Favorita um ou vários pedidos que foram comprados |
-| UC02 - Visualizar pedidos | Vê as informações sobre o pedido |
-| UC03 - Agendar pedidos | Agendar pedidos para mais facilidade na hora de pedir |
-| UC04 - Consultar pedidos | Visualizar, pedir, favorita |
-| UC05 - Registrar pedidos | Registrar os pedidos para que os clientes possam pedir |
-| UC06 - Visualizar pedidos | Visualizar os pedidos que foram registrados |
-| UC07 - controle de pedidos | Gerenciar, organizar os pedidos |
-| UC08 - Gerenciamento | Gerenciar tudo o que é feito na hambúrgueria |
-| UC09 - gerenciar salários | Gerenciar os salários dos funcionários |
-| UC10 - Gerenciar produtos| Gerenciar os produtos que possui e quando comprar |
-| UC11 - Gerenciar os gastos | Controlar os gastos que são realizados |
+| UC01 - Favorita Pedidos | Favorita um ou vários pedidos para facilitar quando for comprar novamente |
+| UC03 - Agendar pedidos | Agendar pedidos para pedir em outra hora |
+| UC04 - Realizar pedidos | Comprar algum produto ou pedido da hamburgueria |
+| UC05 - Consultar pedidos | Visualizar, pedir, favorita |
+| UC06 - Registrar pedidos | Registrar os pedidos para que os clientes possam visualizar e pedir |
+| UC07 - Visualizar pedidos | Visualizar as informações dos pedidos que foram registrados |
+| UC08 - Controle de pedidos | Gerenciar e organizar os pedidos |
+| UC09 - gerenciar salários | Controlar a quantidade de dinheiro que irá da aos fúncionarios|
+| UC10 - Gerenciar produtos| Controlar os produtos que possui em estoque e quando comprar |
+| UC11 - Gerenciar os gastos | Controlar os gastos que são realizados de forma mensal |
 # 3 Visão Lógica
 ## 3.1 Classe
 ![Hamburgueria diagrama drawio](https://user-images.githubusercontent.com/127786578/235370689-36c40207-039b-4d3d-82bc-d3d5acc18e59.png)
