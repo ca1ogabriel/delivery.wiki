@@ -20,10 +20,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC03 - Agendar pedidos | Agendar pedidos para pedir em outra hora |
 | UC04 - Realizar pedidos | Comprar algum produto ou pedido da hamburgueria |
 | UC05 - Consultar pedidos | Visualizar, pedir, favorita |
-| UC06 - Registrar pedidos | Registrar os pedidos para que os clientes possam visualizar e pedir |
 | UC07 - Visualizar pedidos | Visualizar as informações dos pedidos que foram registrados |
 | UC08 - Controle de pedidos | Gerenciar e organizar os pedidos |
-| UC09 - gerenciar salários | Controlar a quantidade de dinheiro que irá da aos fúncionarios|
+| UC09 - gerenciar salários | Controlar os gastos do mês e na quant do salários dos fúncionarios |
 | UC10 - Gerenciar produtos| Controlar os produtos que possui em estoque e quando comprar |
 | UC11 - Gerenciar os gastos | Controlar os gastos que são realizados de forma mensal |
 # 3 Visão Lógica
